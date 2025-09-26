@@ -102,10 +102,11 @@ size = Vector2(63, 56)
 script = ExtResource("1_g2els")
 
 [node name="Quake" type="Quake" parent="."]
-shake_enabled = true
 shake_intensity = 5.0
 shake_duration = 0.0
 pulse_enabled = true
+pulse_intensity = 0.05
+pulse_speed = 2.0
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Quake"]
 position = Vector2(-2, -22)

@@ -37,3 +37,17 @@ position = Vector2(169, 480)
 [node name="cannon" parent="." instance=ExtResource("3_lnu2h")]
 position = Vector2(1126, 565)
 cooldown = 1.0
+
+[node name="cannon2" parent="." instance=ExtResource("3_lnu2h")]
+position = Vector2(248, 195)
+rotation = -0.543352
+cooldown = 1.0
+
+[node name="cannon3" parent="." instance=ExtResource("3_lnu2h")]
+position = Vector2(870, 40)
+rotation = -1.57652
+cooldown = 1.0
+
+[node name="cannon4" parent="." instance=ExtResource("3_lnu2h")]
+position = Vector2(1122, 91)
+cooldown = 1.0
